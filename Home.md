@@ -6,4 +6,3 @@
 * Reuse identifier on the cell. This is an internal name that the table view uses to find free cells to reuse when rows scroll off the screen and new rows must become visible.The table needs to assign cells to those new rows, and recycling existing cells is more efficient than creating new cells. This technique is what makes table views scroll smoothly. Reuse identifiers are also important for when you want to display different types of cells in the same table. 
 ## TableViewDataSource
 * The data source is the link between your data and the table view. The table view needs to know how many rows of data it has and how it should display each of those rows. Dump that data into the table view's. 
-![](/Users/JamesNguyen/Pictures/jn-logo_png.png)
